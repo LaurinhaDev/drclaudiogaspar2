@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Condições atendidas · Dr. Claudio Gaspar, psiquiatra</title>
+<meta name="description" content="O que são, como costumam aparecer e como se tratam: TOC, TEA, TDAH, TOD, ansiedade e pânico, depressão, transtorno bipolar, esquizofrenia e outras condições. Dr. Claudio Gaspar, CRM-SP 184157, RQE 126621.">
+<meta property="og:title" content="Condições atendidas · Dr. Claudio Gaspar">
+<meta property="og:type" content="website">
+<meta property="og:image" content="logo.png">
+<meta name="theme-color" content="#12172b">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Marcellus&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --v900:#1e2748; --v800:#2e3c70; --v700:#3f5190; --v600:#5a6aa8; --v500:#6c7cb8;
+  --v300:#a9b3da; --v200:#d3d8ee; --v100:#eceef8; --v50:#f6f6fb;
+  --creme:#fbfaf7; --ink:#1b2035; --muted:#5d6278; --line:#e3e3ec;
+  --roxo:#6b3fc4; --teal:#147a69; --magenta:#a82c88; --ferrugem:#a8461c; --lima:#86b83a; --royal:#305090; --ciano:#5fc9d3; --oliva:#587414; --mar:#1b7383;
+  --titulo:#1e2748; --secao:#fff; --cartao:#fff; --fundo-forte:#1e2748; --sombra:#1e2748;
+  --acao:#2e3c70; --acao-hover:#6b3fc4; --destaque:#2e3c70; --borda-forte:#a9b3da;
+  --filtro-mapa:saturate(.8);
+  --arco:linear-gradient(90deg,#305090,#6b3fc4,#b0308f,#a8461c,#86b83a,#24a08a,#5fc9d3);
+}
+/* modo escuro */
+:root[data-tema="escuro"]{
+  color-scheme:dark;
+  --v700:#b7c3ee; --v600:#a9b6e4; --v200:#38426b; --v100:#242d52; --v50:#1c2444;
+  --creme:#12172b; --ink:#e9ebf6; --muted:#aeb5cf; --line:#2d3659;
+  --roxo:#b49af5; --teal:#4fcbb4; --magenta:#ea86cf; --ferrugem:#eb9c6e; --lima:#a9d65c; --royal:#93b4f0; --oliva:#b3d264; --mar:#70cfdf;
+  --titulo:#f2f3fb; --secao:#161c35; --cartao:#1c2443; --fundo-forte:#0d1122; --sombra:#04060f;
+  --acao:#5266b6; --acao-hover:#6478c9; --destaque:#cdd6f6; --borda-forte:#4a5688;
+  --logo-ink:#c3cdea; --logo-grey:#a2a9c2;
+  --filtro-mapa:brightness(.82) saturate(.75);
+}
+:root{
+  --r:20px; --shadow:0 18px 50px -24px color-mix(in srgb,var(--sombra) 38%,transparent);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif; --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+:root:not([data-tema="escuro"]){--logo-ink:#576a8f;--logo-grey:#7b7f8c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--ink);background:var(--creme);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;letter-spacing:-.01em;color:var(--titulo)}
+h2{font-size:clamp(2rem,3.6vw,2.8rem)}
+.lead{font-size:1.12rem;color:var(--muted);max-width:60ch}
+section{padding:110px 0}
+.sec-head{max-width:720px;margin-bottom:56px}
+.sec-head h2{margin:0 0 1rem}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:600;font-size:.97rem;text-decoration:none;transition:transform .2s,background .2s,box-shadow .2s;border:1.5px solid transparent;cursor:pointer}
+.btn svg{width:18px;height:18px}
+.btn-primary{background:var(--acao);color:#fff;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--sombra) 70%,transparent)}
+.btn-primary:hover{background:var(--v900);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--borda-forte);color:var(--destaque);background:transparent}
+.btn-ghost:hover{background:var(--v100)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--creme) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.scrolled{border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.brand-mark{height:46px;width:auto}
+.brand-name{font-family:"Marcellus",var(--serif);font-size:1.12rem;letter-spacing:.09em;text-transform:uppercase;color:var(--logo-ink);line-height:1.15}
+.brand-name small{display:block;font-family:var(--sans);font-size:.64rem;letter-spacing:.42em;text-transform:uppercase;color:var(--logo-grey);font-weight:500;margin-top:2px}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none}
+.nav-links a{text-decoration:none;font-size:.95rem;font-weight:500;color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--destaque)}
+.nav-links a{white-space:nowrap}
+@media (max-width:1180px){.nav-links{gap:1.1rem}.nav-links a{font-size:.88rem}.nav-links .btn{padding:.6rem 1rem}.brand-name{font-size:1rem}}
+.nav-links .btn{color:#fff;padding:.7rem 1.2rem}
+.menu-btn{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--titulo)}
+.menu-btn svg{width:26px;height:26px}
+
+@media (max-width:1180px){.nav-links{gap:1.1rem}.nav-links a{font-size:.88rem}.nav-links .btn{padding:.6rem 1rem}.brand-name{font-size:1rem}}
+
+/* footer */
+footer{background:var(--fundo-forte);color:#dee2f2;padding:56px 0 34px;font-size:.9rem}
+.foot{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-start}
+footer .brand-name{color:#fff}
+footer .brand-name small{color:#a9b3da}
+footer .brand-mark{background:#fff;border-radius:14px;padding:5px 7px;height:52px}
+.foot-reg{margin-top:1rem;line-height:1.7}
+.foot-links{display:flex;gap:1.6rem;flex-wrap:wrap}
+.foot-links a{text-decoration:none;color:#eff1fa}
+.foot-links a:hover{color:#fff}
+.foot-bottom{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:.8rem;color:#bac2e1;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:1100px){
+  .menu-btn{display:block}
+  .nav-links{position:fixed;inset:76px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:var(--creme);border-bottom:1px solid var(--line);padding:8px 4vw 20px;transform:translateY(-12px);opacity:0;visibility:hidden;transition:transform .3s,opacity .3s,visibility .3s;box-shadow:0 20px 30px -20px rgba(0,0,0,.2)}
+  .nav-links.open{transform:none;opacity:1;visibility:visible}
+  .nav-links li a{display:block;padding:14px 4px;border-bottom:1px solid var(--line)}
+  .nav-links li:last-child a{margin-top:14px;text-align:center;border:0}
+}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--arco);opacity:.85}
+.btn-primary:hover{background:var(--acao-hover)}
+footer{position:relative}
+footer::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--arco)}
+
+main{padding:56px 0 110px}
+.pagina{display:grid;grid-template-columns:270px minmax(0,1fr);gap:88px;align-items:start}
+.lateral{position:sticky;top:108px;max-height:calc(100vh - 130px);overflow-y:auto;scrollbar-width:thin}
+.voltar{display:inline-block;margin:0 0 18px;font-weight:600;font-size:.95rem;color:var(--destaque);text-underline-offset:4px}
+.indice{list-style:none;border-left:1px solid var(--line)}
+.indice a{display:block;padding:7px 0 7px 18px;margin-left:-1px;border-left:2px solid transparent;font-size:.97rem;line-height:1.35;color:var(--muted);text-decoration:none}
+.indice a:hover{color:var(--ink)}
+.indice a[aria-current]{border-left-color:var(--c);color:var(--c);font-weight:700}
+.cond{max-width:680px}
+html:not(.js) .cond{margin-top:90px}
+.js .cond,.js .intro{display:none}
+.js .cond.ativa,.js .intro.ativa{display:block}
+.cond h1{font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.06;letter-spacing:-.02em;color:var(--c);text-wrap:balance;outline:none}
+.cond .sub{margin-top:.7rem;font-size:1.08rem;color:var(--muted)}
+.cond h2{font-size:1.5rem;margin:2.5rem 0 .8rem}
+.cond p{line-height:1.72}
+.oque{margin-top:2rem;font-size:1.16rem}
+.oque p+p{margin-top:1rem}
+.sinais{padding-left:1.15rem}
+.sinais li{padding:.28rem 0 .28rem .35rem}
+.sinais li::marker{color:var(--c)}
+.agendar{margin-top:2.6rem}
+.agendar p{margin-top:.8rem;font-size:.92rem;color:var(--muted)}
+.ajuda{margin-top:2rem;padding:24px 26px;border-radius:16px;background:color-mix(in srgb,var(--c) 11%,var(--cartao));border:1px solid color-mix(in srgb,var(--c) 40%,var(--cartao))}
+.cond .ajuda h2{margin:0 0 .5rem;font-size:1.32rem;line-height:1.25}
+.ajuda a{text-underline-offset:3px}
+.vizinhas{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:3.6rem;padding-top:24px;border-top:1px solid var(--line)}
+.vizinhas a{font-family:var(--serif);font-size:1.14rem;font-weight:500;line-height:1.25;color:var(--titulo);text-decoration:none}
+.vizinhas a:hover{text-decoration:underline;text-underline-offset:4px}
+.vizinhas a+a{text-align:right}
+.vizinhas small{display:block;margin-bottom:4px;font-family:var(--sans);font-size:.84rem;font-weight:500;color:var(--muted)}
+.intro{padding:0}
+.intro h1{font-size:clamp(2.2rem,4.6vw,3.3rem)}
+.intro>p{margin:.9rem 0 2.2rem;color:var(--muted);font-size:1.1rem}
+.todas{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.todas li{padding:16px 0;border-top:1px solid var(--line)}
+.todas a{display:block;font-family:var(--serif);font-size:1.35rem;font-weight:500;line-height:1.2;color:var(--c);text-decoration:none}
+.todas a:hover{text-decoration:underline;text-underline-offset:4px}
+.todas span{font-size:.92rem;color:var(--muted)}
+.educativo{margin-top:3rem;max-width:680px;font-size:.9rem;color:var(--muted)}
+.escolher{display:none}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--roxo);outline-offset:3px;border-radius:6px}
+@media (max-width:900px){
+  main{padding:22px 0 80px}
+  .pagina{display:block}
+  .lateral{position:static;max-height:none;overflow:visible;margin-bottom:28px}
+  .lateral>.indice{display:none}
+  .voltar{margin-bottom:12px}
+  .escolher{display:block;border:1px solid var(--line);border-radius:14px;background:var(--cartao)}
+  .escolher summary{display:flex;justify-content:space-between;align-items:center;min-height:50px;padding:0 18px;cursor:pointer;font-weight:600;list-style:none}
+  .escolher summary::-webkit-details-marker{display:none}
+  .escolher summary::after{content:"";width:9px;height:9px;border:solid var(--muted);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg)}
+  .escolher[open] summary::after{transform:translateY(2px) rotate(-135deg)}
+  .escolher .indice{border-left:0;padding:0 18px 12px}
+  .escolher .indice a{padding:11px 0;margin:0;border-left:0;border-top:1px solid var(--line)}
+  .oque{font-size:1.08rem;margin-top:1.5rem}
+  .cond h2{font-size:1.36rem;margin-top:2.1rem}
+  .todas{grid-template-columns:1fr}
+  .agendar .btn{width:100%;justify-content:center;min-height:52px}
+  .nav{height:64px}.brand-mark{height:38px}.brand-name{font-size:.95rem}
+  .nav-links{inset:64px 0 auto 0;padding:4px 5vw 24px}
+  .nav-links li a{padding:16px 2px;font-size:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <nav class="wrap nav" aria-label="Principal">
+    <a href="index.html" class="brand" aria-label="Dr. Claudio Gaspar, início">
+      <img class="brand-mark" src="logo-cerebro.png" alt="">
+      <span class="brand-name">Claudio Gaspar<small>Psiquiatria</small></span>
+    </a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="nav-links" id="menu">
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="index.html#areas">Áreas de atuação</a></li>
+      <li><a href="index.html#conteudos">Conteúdos</a></li>
+      <li><a href="index.html#consultorio">Consultório</a></li>
+      <li><a href="index.html#midia">Na mídia</a></li>
+      <li><a class="btn btn-primary" href="index.html#contato">Agendar consulta</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap pagina">
+    <nav class="lateral" aria-label="Condições">
+      <a class="voltar" href="index.html#areas">Voltar para o início</a>
+      <ul class="indice"><li style="--c:var(--magenta)"><a href="#transtorno-bipolar">Bipolaridade</a></li><li style="--c:var(--royal)"><a href="#depressao">Depressão</a></li><li style="--c:var(--teal)"><a href="#suicidologia">Suicidologia</a></li><li style="--c:var(--ferrugem)"><a href="#tdah">TDAH</a></li><li style="--c:var(--oliva)"><a href="#ansiedade-e-panico">Ansiedade e pânico</a></li><li style="--c:var(--mar)"><a href="#toc">TOC</a></li><li style="--c:var(--roxo)"><a href="#tod">TOD</a></li><li style="--c:var(--roxo)"><a href="#tea">TEA</a></li><li style="--c:var(--ferrugem)"><a href="#esquizofrenia">Esquizofrenia</a></li><li style="--c:var(--teal)"><a href="#transtorno-explosivo-intermitente">Transtorno explosivo intermitente</a></li><li style="--c:var(--royal)"><a href="#transtornos-de-personalidade">Transtornos de personalidade</a></li><li style="--c:var(--oliva)"><a href="#transtornos-dissociativos">Transtornos dissociativos</a></li><li style="--c:var(--magenta)"><a href="#transtorno-conversivo">Transtorno conversivo</a></li><li style="--c:var(--mar)"><a href="#hipocondria">Hipocondria</a></li></ul>
+      <details class="escolher"><summary><span>Escolha uma condição</span></summary><ul class="indice"><li style="--c:var(--magenta)"><a href="#transtorno-bipolar">Bipolaridade</a></li><li style="--c:var(--royal)"><a href="#depressao">Depressão</a></li><li style="--c:var(--teal)"><a href="#suicidologia">Suicidologia</a></li><li style="--c:var(--ferrugem)"><a href="#tdah">TDAH</a></li><li style="--c:var(--oliva)"><a href="#ansiedade-e-panico">Ansiedade e pânico</a></li><li style="--c:var(--mar)"><a href="#toc">TOC</a></li><li style="--c:var(--roxo)"><a href="#tod">TOD</a></li><li style="--c:var(--roxo)"><a href="#tea">TEA</a></li><li style="--c:var(--ferrugem)"><a href="#esquizofrenia">Esquizofrenia</a></li><li style="--c:var(--teal)"><a href="#transtorno-explosivo-intermitente">Transtorno explosivo intermitente</a></li><li style="--c:var(--royal)"><a href="#transtornos-de-personalidade">Transtornos de personalidade</a></li><li style="--c:var(--oliva)"><a href="#transtornos-dissociativos">Transtornos dissociativos</a></li><li style="--c:var(--magenta)"><a href="#transtorno-conversivo">Transtorno conversivo</a></li><li style="--c:var(--mar)"><a href="#hipocondria">Hipocondria</a></li></ul></details>
+    </nav>
+    <div>
+      <section class="intro">
+        <h1>Condições atendidas</h1>
+        <p>O que são, como costumam aparecer e como se tratam.</p>
+        <ul class="todas"><li style="--c:var(--magenta)"><a href="#transtorno-bipolar">Bipolaridade</a><span>Transtorno bipolar</span></li><li style="--c:var(--royal)"><a href="#depressao">Depressão</a><span>Transtorno depressivo</span></li><li style="--c:var(--teal)"><a href="#suicidologia">Suicidologia</a><span>Estudo e prevenção do comportamento suicida</span></li><li style="--c:var(--ferrugem)"><a href="#tdah">TDAH</a><span>Transtorno do déficit de atenção com hiperatividade</span></li><li style="--c:var(--oliva)"><a href="#ansiedade-e-panico">Ansiedade e pânico</a><span>Transtornos de ansiedade</span></li><li style="--c:var(--mar)"><a href="#toc">TOC</a><span>Transtorno obsessivo-compulsivo</span></li><li style="--c:var(--roxo)"><a href="#tod">TOD</a><span>Transtorno opositivo desafiador</span></li><li style="--c:var(--roxo)"><a href="#tea">TEA</a><span>Transtorno do espectro autista</span></li><li style="--c:var(--ferrugem)"><a href="#esquizofrenia">Esquizofrenia</a><span>Transtornos psicóticos</span></li><li style="--c:var(--teal)"><a href="#transtorno-explosivo-intermitente">Transtorno explosivo intermitente</a><span>TEI</span></li><li style="--c:var(--royal)"><a href="#transtornos-de-personalidade">Transtornos de personalidade</a><span>Borderline e outros</span></li><li style="--c:var(--oliva)"><a href="#transtornos-dissociativos">Transtornos dissociativos</a><span>Amnésia dissociativa, despersonalização e outros</span></li><li style="--c:var(--magenta)"><a href="#transtorno-conversivo">Transtorno conversivo</a><span>Hoje chamado de transtorno de sintomas neurológicos funcionais</span></li><li style="--c:var(--mar)"><a href="#hipocondria">Hipocondria</a><span>Hoje chamada de transtorno de ansiedade de doença</span></li></ul>
+      </section>
+      <article class="cond" id="transtorno-bipolar" style="--c:var(--magenta)" data-nome="Bipolaridade">
+        <h1 tabindex="-1">Bipolaridade</h1>
+        <p class="sub">Transtorno bipolar</p>
+        <div class="oque"><p>Alternância entre episódios de depressão e episódios de mania ou hipomania, em que a energia e o humor ficam muito elevados ou irritados. Entre as fases, a pessoa pode ficar bem.</p><p>Não é o mesmo que mudar de humor ao longo do dia. O estado de humor precisa se manter na maior parte do tempo por dias seguidos: 4, 7 ou 14, conforme o tipo de episódio.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Fases de muita energia, com menos sono e sem cansaço</li><li>Pensamento acelerado e fala rápida</li><li>Gastos, planos ou decisões arriscadas fora do habitual</li><li>Irritabilidade intensa</li><li>Fases de tristeza, lentidão e perda de interesse</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Quando essas fases são percebidas pela própria pessoa ou por quem convive com ela. Mania intensa, com perda de contato com a realidade ou comportamento de risco, é urgência médica.</p>
+        <h2>Como é o tratamento</h2>
+        <p>Estabilizadores do humor, como o lítio, e outros medicamentos previnem novos episódios. Psicoterapia, sono regular e reconhecimento dos primeiros sinais de recaída completam o cuidado. Automedicação com antidepressivos pode piorar o quadro.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#hipocondria"><small>Anterior</small>Hipocondria</a>
+          <a href="#depressao"><small>Próxima</small>Depressão</a>
+        </nav>
+      </article>
+      <article class="cond" id="depressao" style="--c:var(--royal)" data-nome="Depressão">
+        <h1 tabindex="-1">Depressão</h1>
+        <p class="sub">Transtorno depressivo</p>
+        <div class="oque"><p>Tristeza persistente ou perda de interesse e prazer por semanas, com mudanças no sono, no apetite, na energia e na concentração.</p><p>Não é fraqueza nem falta de vontade. É uma condição médica, e existem tratamentos eficazes.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Tristeza, vazio ou desânimo na maior parte dos dias</li><li>Irritabilidade, comum em crianças e adolescentes</li><li>Perda de interesse pelo que antes dava prazer</li><li>Sono e apetite alterados, cansaço</li><li>Culpa, desesperança ou dificuldade para se concentrar</li><li>Pensamentos de morte</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Quando os sintomas duram duas semanas ou mais, ou antes disso se forem intensos. Se houver pensamentos de morte ou de suicídio, procure ajuda no mesmo dia: CVV 188, SAMU 192 ou pronto-socorro.</p>
+        <h2>Como é o tratamento</h2>
+        <p>Psicoterapia e antidepressivos, juntos ou separados, conforme a gravidade. O efeito dos medicamentos costuma levar algumas semanas. Atividade física e sono regular ajudam, mas não substituem o tratamento.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#transtorno-bipolar"><small>Anterior</small>Bipolaridade</a>
+          <a href="#suicidologia"><small>Próxima</small>Suicidologia</a>
+        </nav>
+      </article>
+      <article class="cond" id="suicidologia" style="--c:var(--teal)" data-nome="Suicidologia">
+        <h1 tabindex="-1">Suicidologia</h1>
+        <p class="sub">Estudo e prevenção do comportamento suicida</p>
+        <aside class="ajuda">
+          <h2>Se você está pensando em morrer, não precisa passar por isso sem ajuda</h2>
+          <p>Ligue para o <a href="tel:188"><b>CVV, 188</b></a>. O atendimento é gratuito e funciona 24 horas. Em perigo imediato, ligue <a href="tel:192"><b>192 (SAMU)</b></a> ou vá ao pronto-socorro mais próximo.</p>
+        </aside>
+        <div class="oque"><p>Suicidologia é a área que estuda o comportamento suicida e, principalmente, as formas de preveni-lo. O suicídio quase nunca tem uma causa única: envolve sofrimento intenso, saúde mental, história de vida e contexto. Com cuidado adequado, é possível atravessar a crise.</p><p>O tema faz parte da pesquisa de doutorado do Dr. Claudio, sobre a relação entre transtorno bipolar, depressão, ansiedade, TDAH e suicídio na adolescência e em adultos jovens.</p></div>
+        <h2>Sinais de alerta</h2>
+        <ul class="sinais"><li>Falar em morrer, em ser um peso ou em não ver saída</li><li>Despedir-se ou doar objetos importantes</li><li>Isolar-se de amigos e da família</li><li>Mudanças bruscas no humor, no sono ou no comportamento</li><li>Aumento do uso de álcool ou outras drogas</li><li>Tentativa de suicídio anterior</li></ul>
+        <h2>Como ajudar alguém</h2>
+        <p>Leve a sério e converse com calma, em um lugar reservado. Pergunte diretamente se a pessoa está pensando em morrer: perguntar não coloca a ideia na cabeça de ninguém. Ouça sem julgar. Se houver risco imediato, não a deixe sozinha, afaste o que ela possa usar para se machucar e vá com ela a um pronto-socorro ou ligue 192.</p>
+        <h2>Como é o cuidado</h2>
+        <p>O cuidado começa pela avaliação do risco e por um plano de segurança feito junto com a pessoa. Depois vem o tratamento do que está por trás do sofrimento, com psicoterapia e, quando indicados, medicamentos. O acompanhamento próximo e a participação da família fazem diferença.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          <p>O WhatsApp do consultório não atende emergências.</p>
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#depressao"><small>Anterior</small>Depressão</a>
+          <a href="#tdah"><small>Próxima</small>TDAH</a>
+        </nav>
+      </article>
+      <article class="cond" id="tdah" style="--c:var(--ferrugem)" data-nome="TDAH">
+        <h1 tabindex="-1">TDAH</h1>
+        <p class="sub">Transtorno do déficit de atenção com hiperatividade</p>
+        <div class="oque"><p>Padrão persistente de desatenção, hiperatividade ou impulsividade que atrapalha a escola, o trabalho e os relacionamentos.</p><p>Os sinais começam na infância e, em muitos casos, continuam na vida adulta, quando a agitação costuma dar lugar a uma inquietação interna.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Distração fácil, esquecimentos e perda de objetos</li><li>Dificuldade para começar, organizar ou terminar tarefas</li><li>Inquietação, falar demais, não conseguir esperar a vez</li><li>Decisões por impulso</li><li>Em adultos, atrasos, procrastinação e a sensação de estar sempre correndo atrás</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Quando os sinais aparecem em mais de um ambiente, como casa e escola ou casa e trabalho, e trazem prejuízo real. Falta de sono, ansiedade e depressão também afetam a atenção, por isso a avaliação precisa ser cuidadosa.</p>
+        <h2>Como é o tratamento</h2>
+        <p>Envolve informação para a pessoa e a família, estratégias de organização, adaptações na escola ou no trabalho e terapia. Quando indicados, os medicamentos costumam ter bom efeito e pedem acompanhamento médico regular.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#suicidologia"><small>Anterior</small>Suicidologia</a>
+          <a href="#ansiedade-e-panico"><small>Próxima</small>Ansiedade e pânico</a>
+        </nav>
+      </article>
+      <article class="cond" id="ansiedade-e-panico" style="--c:var(--oliva)" data-nome="Ansiedade e pânico">
+        <h1 tabindex="-1">Ansiedade e pânico</h1>
+        <p class="sub">Transtornos de ansiedade</p>
+        <div class="oque"><p>Sentir ansiedade é normal e até útil. Ela vira transtorno quando é intensa, frequente e difícil de controlar. Inclui a ansiedade generalizada, a ansiedade social, as fobias e o transtorno de pânico.</p><p>Na crise de pânico, o medo sobe de repente e chega ao auge em poucos minutos, com sintomas físicos fortes e a sensação de que algo terrível vai acontecer.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Preocupação excessiva e difícil de desligar</li><li>Coração acelerado, falta de ar, tremor ou aperto no peito</li><li>Medo de morrer ou de perder o controle durante a crise</li><li>Tensão muscular, insônia e irritabilidade</li><li>Evitar lugares ou situações por medo de passar mal</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Quando a ansiedade limita escolhas, atrapalha o sono ou faz a pessoa evitar situações. Dor no peito, desmaio ou falta de ar, principalmente na primeira vez, precisam de avaliação em um pronto-socorro para descartar causas físicas.</p>
+        <h2>Como é o tratamento</h2>
+        <p>A terapia cognitivo-comportamental e alguns antidepressivos têm bons resultados. Calmantes, quando indicados, costumam ser usados por pouco tempo, pelo risco de dependência.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#tdah"><small>Anterior</small>TDAH</a>
+          <a href="#toc"><small>Próxima</small>TOC</a>
+        </nav>
+      </article>
+      <article class="cond" id="toc" style="--c:var(--mar)" data-nome="TOC">
+        <h1 tabindex="-1">TOC</h1>
+        <p class="sub">Transtorno obsessivo-compulsivo</p>
+        <div class="oque"><p>Obsessões são pensamentos, imagens ou impulsos que invadem a mente contra a vontade e causam angústia. Compulsões são comportamentos ou atos mentais repetidos para tentar aliviar essa angústia, como lavar, conferir ou contar.</p><p>A pessoa muitas vezes percebe que o medo é exagerado e, mesmo assim, não consegue parar. O alívio dura pouco e o ciclo recomeça.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Medo de contaminação e limpeza repetida</li><li>Conferir portas, fogão ou mensagens várias vezes</li><li>Necessidade de ordem, simetria ou de repetir até ficar “do jeito certo”</li><li>Pensamentos indesejados, de conteúdo agressivo, religioso ou sexual, que trazem culpa e vergonha</li><li>Rituais mentais, como rezar ou repetir palavras em silêncio</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Quando os pensamentos e rituais tomam muito tempo do dia (mais de uma hora já é um sinal de atenção), causam sofrimento ou atrapalham a rotina. Em crianças, repare se a família passou a participar dos rituais. Ter um pensamento desses não significa querer agir de acordo com ele.</p>
+        <h2>Como é o tratamento</h2>
+        <p>A terapia cognitivo-comportamental com exposição e prevenção de resposta é um dos tratamentos com melhor resultado. Antidepressivos que atuam na serotonina também ajudam, sozinhos ou junto com a terapia. A família aprende a apoiar sem reforçar os rituais.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#ansiedade-e-panico"><small>Anterior</small>Ansiedade e pânico</a>
+          <a href="#tod"><small>Próxima</small>TOD</a>
+        </nav>
+      </article>
+      <article class="cond" id="tod" style="--c:var(--roxo)" data-nome="TOD">
+        <h1 tabindex="-1">TOD</h1>
+        <p class="sub">Transtorno opositivo desafiador</p>
+        <div class="oque"><p>Toda criança desafia os adultos de vez em quando. No TOD, a irritação, as discussões e o desafio formam um padrão que dura pelo menos seis meses, é mais intenso do que o esperado para a idade e desgasta a convivência em casa ou na escola.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Perde a calma com facilidade</li><li>Discute com pais, professores e outras figuras de autoridade</li><li>Recusa regras e pedidos com frequência</li><li>Provoca os outros de propósito e culpa os outros pelos próprios erros</li><li>Fica ressentida ou busca vingança</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Quando os conflitos são quase diários, a escola chama com frequência ou a família se sente sem saída. TDAH, ansiedade e depressão podem estar por trás do comportamento ou junto com ele, e tratá-los muda o quadro.</p>
+        <h2>Como é o tratamento</h2>
+        <p>O principal é a orientação de pais, com formas mais claras e consistentes de lidar com limites e reforçar o que vai bem. Psicoterapia e parceria com a escola completam o cuidado. Medicamentos entram às vezes, em geral para tratar condições associadas ou irritabilidade intensa.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#toc"><small>Anterior</small>TOC</a>
+          <a href="#tea"><small>Próxima</small>TEA</a>
+        </nav>
+      </article>
+      <article class="cond" id="tea" style="--c:var(--roxo)" data-nome="TEA">
+        <h1 tabindex="-1">TEA</h1>
+        <p class="sub">Transtorno do espectro autista</p>
+        <div class="oque"><p>Condição do neurodesenvolvimento marcada por diferenças na comunicação e na interação social e por padrões repetitivos de comportamento, interesses restritos ou sensibilidades sensoriais.</p><p>Aparece desde a infância, com intensidade muito variável. Algumas pessoas precisam de apoio em quase tudo; outras só recebem o diagnóstico na vida adulta.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Pouco contato visual ou pouca resposta quando chamam pelo nome</li><li>Atraso ou diferenças na fala e no uso de gestos</li><li>Brincadeiras repetitivas e interesses muito intensos</li><li>Sofrimento com mudanças de rotina</li><li>Incômodo com sons, luzes, texturas ou cheiros</li><li>Em adultos, cansaço por tentar decifrar regras sociais o tempo todo</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Atraso na fala ou perda de habilidades que a criança já tinha merecem avaliação logo, sem esperar “o tempo dela”. Em adolescentes e adultos, vale procurar quando a sensação de ser diferente vem acompanhada de esgotamento, ansiedade ou isolamento.</p>
+        <h2>Como é o tratamento</h2>
+        <p>O plano é individual e costuma reunir psicologia, fonoaudiologia, terapia ocupacional, escola e família. Não existe remédio para o autismo em si. Medicamentos podem ajudar em situações associadas, como irritabilidade intensa, insônia, ansiedade ou TDAH.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#tod"><small>Anterior</small>TOD</a>
+          <a href="#esquizofrenia"><small>Próxima</small>Esquizofrenia</a>
+        </nav>
+      </article>
+      <article class="cond" id="esquizofrenia" style="--c:var(--ferrugem)" data-nome="Esquizofrenia">
+        <h1 tabindex="-1">Esquizofrenia</h1>
+        <p class="sub">Transtornos psicóticos</p>
+        <div class="oque"><p>Transtorno que afeta o pensamento, a percepção e o comportamento. A pessoa pode ter alucinações, como ouvir vozes, e delírios, que são crenças muito firmes sem base na realidade.</p><p>Costuma surgir no fim da adolescência ou no início da vida adulta. Ao contrário do que se imagina, a maioria das pessoas com esquizofrenia não é violenta.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Ouvir vozes ou perceber coisas que os outros não percebem</li><li>Sentir-se perseguido ou vigiado sem motivo real</li><li>Fala confusa ou difícil de acompanhar</li><li>Isolamento, falta de iniciativa e descuido consigo</li><li>Queda no rendimento na escola ou no trabalho</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Aos primeiros sinais. Tratar cedo melhora a evolução. Se a pessoa estiver muito agitada, sem comer ou dormir, ou em risco, procure um pronto-socorro ou ligue 192.</p>
+        <h2>Como é o tratamento</h2>
+        <p>Os antipsicóticos são a base do tratamento e pedem uso contínuo e acompanhamento. Psicoterapia, apoio à família e reabilitação ajudam a retomar estudos, trabalho e convivência.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#tea"><small>Anterior</small>TEA</a>
+          <a href="#transtorno-explosivo-intermitente"><small>Próxima</small>Transtorno explosivo intermitente</a>
+        </nav>
+      </article>
+      <article class="cond" id="transtorno-explosivo-intermitente" style="--c:var(--teal)" data-nome="Transtorno explosivo intermitente">
+        <h1 tabindex="-1">Transtorno explosivo intermitente</h1>
+        <p class="sub">TEI</p>
+        <div class="oque"><p>Crises repetidas de agressividade impulsiva, muito desproporcionais ao que as provocou. Podem envolver gritos e ameaças, objetos quebrados ou agressão física.</p><p>As explosões não são planejadas. Costumam passar rápido e deixar arrependimento, vergonha e relações desgastadas.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Reações explosivas a frustrações pequenas</li><li>Tensão ou agitação logo antes da crise</li><li>Gritos, ameaças ou destruição de objetos</li><li>Alívio no momento e culpa depois</li><li>Problemas no trabalho, no trânsito, na família ou com a justiça</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Quando as crises se repetem, assustam quem está perto ou já causaram prejuízo. Nenhum diagnóstico justifica violência. Se alguém está em risco agora, ligue 190. A Central de Atendimento à Mulher atende pelo 180.</p>
+        <h2>Como é o tratamento</h2>
+        <p>A terapia cognitivo-comportamental ajuda a reconhecer os sinais que vêm antes da crise e a responder de outro jeito. Medicamentos podem diminuir a frequência e a intensidade das explosões. A avaliação também investiga outras causas de agressividade, como transtorno bipolar, uso de substâncias e condições neurológicas.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#esquizofrenia"><small>Anterior</small>Esquizofrenia</a>
+          <a href="#transtornos-de-personalidade"><small>Próxima</small>Transtornos de personalidade</a>
+        </nav>
+      </article>
+      <article class="cond" id="transtornos-de-personalidade" style="--c:var(--royal)" data-nome="Transtornos de personalidade">
+        <h1 tabindex="-1">Transtornos de personalidade</h1>
+        <p class="sub">Borderline e outros</p>
+        <div class="oque"><p>Todo mundo tem um jeito de pensar, sentir e se relacionar. Fala-se em transtorno quando esse jeito é rígido, aparece em quase todas as áreas da vida e causa sofrimento ou prejuízo por muitos anos.</p><p>Existem vários tipos. O transtorno de personalidade borderline é um dos mais conhecidos, com emoções muito intensas, medo de abandono e relações instáveis.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Relações que se rompem sempre de forma parecida</li><li>Medo intenso de ser abandonado ou rejeitado</li><li>Emoções que sobem rápido e demoram a baixar</li><li>Desconfiança constante ou necessidade extrema de controle</li><li>Impulsividade e sensação de vazio</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Quando os mesmos conflitos se repetem com pessoas e lugares diferentes, ou quando há impulsividade perigosa ou autolesão. Se houver pensamentos de suicídio, procure ajuda no mesmo dia: CVV 188, SAMU 192 ou pronto-socorro.</p>
+        <h2>Como é o tratamento</h2>
+        <p>A psicoterapia é a base do tratamento, e há abordagens desenvolvidas para isso, como a terapia comportamental dialética. Medicamentos podem ajudar em sintomas específicos e em condições associadas. Muitas pessoas melhoram bastante ao longo dos anos.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#transtorno-explosivo-intermitente"><small>Anterior</small>Transtorno explosivo intermitente</a>
+          <a href="#transtornos-dissociativos"><small>Próxima</small>Transtornos dissociativos</a>
+        </nav>
+      </article>
+      <article class="cond" id="transtornos-dissociativos" style="--c:var(--oliva)" data-nome="Transtornos dissociativos">
+        <h1 tabindex="-1">Transtornos dissociativos</h1>
+        <p class="sub">Amnésia dissociativa, despersonalização e outros</p>
+        <div class="oque"><p>Na dissociação, partes da experiência que costumam andar juntas, como memória, identidade, emoções e percepção do corpo, ficam desconectadas. Muitas vezes isso surge depois de um trauma ou de um estresse muito intenso.</p><p>Sentir-se “no automático” ou fora do ar por alguns instantes, em momentos de cansaço ou tensão, é comum e não é transtorno.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Lacunas de memória sobre fatos importantes, além do esquecimento comum</li><li>Sensação de se observar de fora do próprio corpo</li><li>Impressão de que o mundo está irreal, distante ou enevoado</li><li>Sensação de ter partes ou identidades diferentes</li><li>“Desligar” diante de situações difíceis</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Quando os episódios se repetem, assustam ou atrapalham a vida. Epilepsia, outras condições neurológicas e uso de substâncias podem causar sintomas parecidos e precisam ser investigados.</p>
+        <h2>Como é o tratamento</h2>
+        <p>A psicoterapia é o tratamento principal. Começa por segurança e estabilidade e, no tempo da pessoa, trabalha as experiências traumáticas. Medicamentos podem tratar depressão e ansiedade associadas.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#transtornos-de-personalidade"><small>Anterior</small>Transtornos de personalidade</a>
+          <a href="#transtorno-conversivo"><small>Próxima</small>Transtorno conversivo</a>
+        </nav>
+      </article>
+      <article class="cond" id="transtorno-conversivo" style="--c:var(--magenta)" data-nome="Transtorno conversivo">
+        <h1 tabindex="-1">Transtorno conversivo</h1>
+        <p class="sub">Hoje chamado de transtorno de sintomas neurológicos funcionais</p>
+        <div class="oque"><p>A pessoa tem sintomas neurológicos, como fraqueza, tremor ou crises parecidas com convulsões, sem que uma doença neurológica explique o quadro. O problema está no funcionamento do sistema nervoso, e não em uma lesão.</p><p>Os sintomas são reais e involuntários. Não é fingimento nem “frescura”.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Fraqueza ou paralisia de um braço ou perna</li><li>Tremores ou dificuldade para andar</li><li>Crises parecidas com convulsões</li><li>Perda da voz, da visão ou da sensibilidade</li><li>Sintomas que mudam ao longo do tempo ou pioram com estresse</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Fraqueza de um lado do corpo, boca torta ou fala enrolada que começam de repente são uma emergência: ligue 192. Depois da avaliação neurológica, se o diagnóstico for de sintomas funcionais, quanto antes o tratamento começar, melhor.</p>
+        <h2>Como é o tratamento</h2>
+        <p>O primeiro passo é uma explicação clara do diagnóstico. Psicoterapia e fisioterapia voltada para sintomas funcionais são as bases, com neurologia e psiquiatria trabalhando juntas. Ansiedade e depressão, quando presentes, também são tratadas.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#transtornos-dissociativos"><small>Anterior</small>Transtornos dissociativos</a>
+          <a href="#hipocondria"><small>Próxima</small>Hipocondria</a>
+        </nav>
+      </article>
+      <article class="cond" id="hipocondria" style="--c:var(--mar)" data-nome="Hipocondria">
+        <h1 tabindex="-1">Hipocondria</h1>
+        <p class="sub">Hoje chamada de transtorno de ansiedade de doença</p>
+        <div class="oque"><p>Preocupação persistente em ter ou vir a ter uma doença grave, mesmo com exames normais e sintomas leves ou ausentes. O sofrimento é verdadeiro, e a tranquilidade depois de uma consulta ou de um exame costuma durar pouco.</p></div>
+        <h2>Como costuma aparecer</h2>
+        <ul class="sinais"><li>Examinar o corpo várias vezes em busca de sinais</li><li>Interpretar sensações comuns, como o coração batendo, como sinal de doença</li><li>Pesquisar sintomas na internet por horas</li><li>Repetir consultas e exames, ou evitar médicos por medo</li><li>Dificuldade para pensar em outra coisa</li></ul>
+        <h2>Quando procurar ajuda</h2>
+        <p>Quando a preocupação dura meses, ocupa boa parte do dia ou afeta o trabalho e a família. Sintomas novos ou persistentes merecem avaliação médica como os de qualquer pessoa.</p>
+        <h2>Como é o tratamento</h2>
+        <p>A terapia cognitivo-comportamental tem bons resultados. Ajuda muito ter um médico de referência, com consultas combinadas, em vez de recomeçar a investigação a cada susto. Antidepressivos podem ser indicados em alguns casos.</p>
+        <div class="agendar">
+          <a class="btn btn-primary" href="https://wa.me/5511974747725?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Claudio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 12Z"/></svg>Agendar pelo WhatsApp</a>
+          
+        </div>
+        <nav class="vizinhas" aria-label="Outras condições">
+          <a href="#transtorno-conversivo"><small>Anterior</small>Transtorno conversivo</a>
+          <a href="#transtorno-bipolar"><small>Próxima</small>Bipolaridade</a>
+        </nav>
+      </article>
+      <p class="educativo">Conteúdo educativo. Não substitui uma avaliação médica individual.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="index.html" class="brand"><img class="brand-mark" src="logo-cerebro.png" alt=""><span class="brand-name">Claudio Gaspar<small>Psiquiatria</small></span></a>
+        <p class="foot-reg">Psiquiatria do adulto, da infância e da adolescência<br>CRM-SP 184157 · RQE 126621<br>Vila Clementino, São Paulo – SP · 04041-050</p>
+      </div>
+      <nav class="foot-links" aria-label="Rodapé">
+        <a href="index.html#sobre">Sobre</a>
+        <a href="index.html#areas">Áreas de atuação</a>
+        <a href="index.html#consultorio">Consultório</a>
+        <a href="index.html#midia">Na mídia</a>
+        <a href="https://www.instagram.com/drclaudiogaspar/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="ano">2026</span> Dr. Claudio Gaspar. Todos os direitos reservados.</span>
+      <span>Conteúdo informativo. Não substitui consulta médica.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.getElementById('ano').textContent = new Date().getFullYear();
+
+  var header = document.querySelector('header');
+  window.addEventListener('scroll', function(){ header.classList.toggle('scrolled', window.scrollY > 10); }, {passive:true});
+  var menuBtn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
+  menuBtn.addEventListener('click', function(){ menuBtn.setAttribute('aria-expanded', menu.classList.toggle('open')); });
+
+  // mostra uma condição por vez, conforme o endereço (#toc, #tea...)
+  var conds = [].slice.call(document.querySelectorAll('.cond')), intro = document.querySelector('.intro'), links = [].slice.call(document.querySelectorAll('.indice a'));
+  var escolher = document.querySelector('.escolher'), rotulo = escolher.querySelector('summary span');
+  function mostra(focar){
+    var id = location.hash.slice(1), atual = conds.filter(function(c){ return c.id === id; })[0];
+    conds.forEach(function(c){ c.classList.toggle('ativa', c === atual); });
+    intro.classList.toggle('ativa', !atual);
+    links.forEach(function(a){ if (a.getAttribute('href') === '#' + id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    rotulo.textContent = atual ? 'Ver outras condições' : 'Escolha uma condição';
+    escolher.open = false;
+    document.title = (atual ? atual.dataset.nome : 'Condições atendidas') + ' · Dr. Claudio Gaspar, psiquiatra';
+    window.scrollTo({top: 0, behavior: 'instant'});
+    if (focar && atual) atual.querySelector('h1').focus({preventScroll: true});
+  }
+  window.addEventListener('hashchange', function(){ mostra(true); });
+  mostra(false);
+  window.addEventListener('load', function(){ window.scrollTo({top: 0, behavior: 'instant'}); });
+})();
+</script>
+</body>
+</html>
